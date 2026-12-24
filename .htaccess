@@ -1,0 +1,847 @@
+# ============================================================
+# PolySun Thread — Hostinger .htaccess (generated 301 map)
+# 250 legacy URLs -> clean canonical URLs, zero ranking loss
+# ============================================================
+Options -MultiViews -Indexes
+RewriteEngine On
+
+# 1. Force HTTPS and canonical www host
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]
+RewriteCond %{HTTP_HOST} !^www\.polysunthread\.com$ [NC]
+RewriteRule ^ https://www.polysunthread.com%{REQUEST_URI} [R=301,L,NE]
+
+# 2. Exact 301 redirects — legacy query-string product & news URLs
+RewriteCond %{QUERY_STRING} ^92\-100\-Spun\-Polyester\-202\-Sewing\-Thread\-92\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/100-spun-polyester-202-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^109\-Sewing\-thread\-kit\-for\-home\-sewing\-109\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/sewing-thread-kit-for-home-sewing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^110\-Sewing\-thread\-kit\-for\-Hand\-Embroidery\-110\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/sewing-thread-kit-for-hand-embroidery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^111\-Handwork\-Sewing\-Kits\-111\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/handwork-sewing-kits/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^116\-Optical\-White\-Polyester\-Yarn\-402\-Polyester\-Thread\-116\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/optical-white-polyester-yarn-402-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^119\-Polyester\-Thread\-402\-Sewing\-Thread\-119\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-thread-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^132\-China\-Sewing\-Thread\-202\-203\-402\-603\-132\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/100-spun-polyester-202-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^133\-Optical\-White\-402\-Polyester\-Yarn\-133\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/optical-white-402-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^136\-China\-502\-Polyester\-yarn\-502\-136\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-502-polyester-yarn-502/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^137\-Optical\-White\-502\-Polyester\-Yarn\-502\-Polyester\-Thread\-137\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/optical-white-502-polyester-yarn-502-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^138\-Food\-bag\-Closing\-Sewing\-Thread\-138\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/food-bag-closing-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^143\-High\-Strength\-100\-Polyester\-Filament\-Thread\-150D2\-Polyester\-Filament\-Yarn\-150D3\-143\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-strength-100-polyester-filament-thread-150d2-polyester-filament-yarn-150d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^144\-150D2210D2\-Polyester\-Filament\-Sewing\-Thread\-144\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/150d2210d2-polyester-filament-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^145\-High\-Tenacity\-Polyester\-Filament\-Thread\-150D\-210D\-250D\-Sewing\-Thread\-145\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-filament-thread-150d-210d-250d-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^154\-Bag\-Closing\-Thread\-104\-208\-Polyester\-Spun\-Yarn\-154\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-104-208-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^156\-Black\-Polyester\-Spun\-Yarn\-402\-DDB\-402\-Polyester\-Yarn\-156\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-402-ddb-402-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^161\-602\-603\-Polyester\-Spun\-Yarn\-602\-603\-Sewing\-Thread\-161\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/602-603-polyester-spun-yarn-602-603-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^162\-Black\-402\-422\-Polyester\-Spun\-Yarn\-Black\-402\-422\-Sewing\-Thread\-162\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-402-422-polyester-spun-yarn-black-402-422-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^164\-Black\-Polyester\-Spun\-Yarn\-202\-203\-Black\-Sewing\-Thread\-164\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-202-203-black-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^165\-Polyester\-Spun\-Yarn\-502\-to\-Bangladesh\-165\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-502-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^166\-Prime\-Quality\-Polyester\-Yarn\-402\-603\-to\-Vietnam\-166\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/prime-quality-polyester-yarn-402-603-to-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^167\-Polyester\-Spun\-Yarn\-503\-Pakistan\-167\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-503-pakistan/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^168\-China\-Cheap\-Price\-402\-Sewing\-Thread\-2000Meter\-20000Meter\-168\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-cheap-price-402-sewing-thread-2000meter-20000meter/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^169\-Polyester\-Sewing\-Thread\-402\-5000Y5000M\-169\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-sewing-thread-402-5000y5000m/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^171\-High\-Strength\-150D2\-150D3\-Filament\-Polyester\-Thread\-171\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-strength-150d2-150d3-filament-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^173\-150D3\-420D2\-Polyester\-Filament\-Sewing\-Thread\-173\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/150d3-420d2-polyester-filament-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^175\-Polyester\-Spun\-Yarn\-12s4\-12s5\-Bag\-Closing\-Thread\-175\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-12s4-12s5-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^176\-Polyester\-Spun\-Yarn\-18s4\-18s6\-for\-Bag\-Closing\-176\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-18s4-18s6-for-bag-closing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^178\-Industrial\-Bag\-Stitching\-Thread\-20s6\-20s8\-178\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/industrial-bag-stitching-thread-20s6-20s8/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^179\-Industrial\-Bag\-Closing\-Thread\-12s4\-12s5\-179\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-12s4-12s5/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^180\-Sack\-Bag\-Closing\-Thread\-18s3\-18s5\-180\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/sack-bag-closing-thread-18s3-18s5/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^182\-Bag\-Closing\-Thread\-206\-208\-Polyester\-Spun\-Yarn\-182\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-206-208-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^183\-40s2\-Polyester\-Yarn\-402\-Sewing\-Thread\-183\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/40s2-polyester-yarn-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^184\-40s2\-Polyester\-Spun\-Yarn\-\-for\-402\-Sewing\-Thread\-184\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/40s2-polyester-spun-yarn-for-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^185\-china\-polyester\-spun\-yarn\-20s2\-20s3\-185\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-polyester-spun-yarn-20s2-20s3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^186\-Black\-60s3\-Polyester\-Spun\-Yarn\-for\-Sewing\-Thread\-186\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-60s3-polyester-spun-yarn-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^187\-40s2\-Polyester\-Spun\-Yarn\-to\-Indonesia\-187\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/40s2-polyester-spun-yarn-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^188\-40s2\-Sewing\-Thread\-to\-Italy\-188\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/40s2-sewing-thread-to-italy/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^190\-China\-Bag\-Closing\-Thread\-10s4\-20s6\-20s8\-Polyester\-Spun\-Yarn\-190\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-bag-closing-thread-10s4-20s6-20s8-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^191\-Industrial\-Bag\-Closing\-Thread\-206\-208\-191\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-208/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^192\-Spun\-Polyester\-402\-Sewing\-Thread\-192\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/spun-polyester-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^193\-Optical\-White\-502\-Polyester\-Yarn\-to\-Bangladesh\-193\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/optical-white-502-polyester-yarn-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^194\-China\-502\-Sewing\-Thread\-to\-Bangladesh\-194\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-502-sewing-thread-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^195\-202203402\-Sewing\-Thread\-500\-1000g\-195\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/202203402-sewing-thread-500-1000g/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^196\-China\-Polyester\-603\-Sewing\-Thread\-Cheap\-Price\-196\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-polyester-603-sewing-thread-cheap-price/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^198\-Good\-Price\-Polyester\-Spun\-Yarn\-602\-603\-198\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/good-price-polyester-spun-yarn-602-603/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^199\-Blue\-Light\-Optical\-White\-402\-502\-Polyester\-Yarn\-199\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/blue-light-optical-white-402-502-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^200\-China\-402\-Polyester\-Spun\-Yarn\-402\-Thailand\-200\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-402-polyester-spun-yarn-402-thailand/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^201\-402\-Polyester\-Spun\-Yarn\-422\-to\-Turkey\-201\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/402-polyester-spun-yarn-422-to-turkey/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^202\-Polyester\-12\-4\-12\-5\-Industrial\-Bag\-Closing\-Thread\-202\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-12-4-12-5-industrial-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^203\-Bag\-Closing\-Thread\-103\-bag\-closing\-thread\-124\-bag\-closing\-thread\-206\-203\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-103-bag-closing-thread-124-bag-closing-thread-206/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^204\-Bag\-Closing\-thread\-204\-Bag\-Closing\-thread\-206\-Bag\-Closing\-thread\-208\-204\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-208/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^205\-DDB\-402\-422\-Black\-Polyester\-Spun\-Yarn\-205\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/ddb-402-422-black-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^206\-Semi\-Dull\-Polyester\-Spun\-Yarn\-402\-422\-to\-Peru\-206\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/semi-dull-polyester-spun-yarn-402-422-to-peru/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^207\-Industrial\-Bag\-Closing\-Thread\-206\-209\-to\-Thailand\-207\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-209-to-thailand/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^208\-Prime\-Quality\-Polyester\-Spun\-Yarn\-45\-2\-to\-Bangladesh\-208\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/prime-quality-polyester-spun-yarn-45-2-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^209\-Black\-Polyester\-Spun\-Yarn\-402\-DDB\-to\-Indonesia\-209\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-402-ddb-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^210\-Bag\-Closing\-Thread\-105\-206\-209\-to\-Indonesia\-210\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-105-206-209-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^211\-Dope\-Dyed\-Black\-High\-Tenacity\-Polyester\-Thread\-211\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/dope-dyed-black-high-tenacity-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^217\-High\-Tenacity\-Polyester\-Sewing\-Thread\-217\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^218\-Polyester\-High\-Tenacity\-Sewing\-Thread\-218\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-high-tenacity-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^219\-Poly\-Poly\-Core\-Spun\-Yarn\-402\-for\-Sewing\-Thread\-219\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-spun-yarn-402-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^220\-Poly\-Poly\-Core\-Spun\-Yarn\-220\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^221\-Poly\-Poly\-Core\-Spun\-Thread\-221\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-spun-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^222\-402\-Sewing\-Thread\-5000M\-to\-Russia\-222\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/402-sewing-thread-5000m-to-russia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^224\-China\-402\-Sewing\-Thread\-to\-Peru\-224\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/china-402-sewing-thread-to-peru/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^225\-402\-Sewing\-Thread\-30000Meters\-225\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/402-sewing-thread-30000meters/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^228\-75D2\-108D2\-120D2\-150D2\-Embroidery\-Thread\-228\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/75d2-108d2-120d2-150d2-embroidery-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^229\-PBT\-FLEX\-Thread\-TEX27\-229\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/pbt-flex-thread-tex27/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^230\-PBT\-FLEX\-Thread\-TKT110\-TKT120\-230\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/pbt-flex-thread-tkt110-tkt120/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^231\-PTT\-FLEX\-Thread\-200D\-300D\-450D\-231\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/ptt-flex-thread-200d-300d-450d/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^232\-Polyester\-Flat\-Braided\-Thread\-on\-Dyeing\-Tube\-232\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-flat-braided-thread-on-dyeing-tube/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^233\-Polyester\-Moccasins\-Thread\-for\-Dyeing\-233\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-moccasins-thread-for-dyeing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^235\-Polyester\-Bonded\-Sewing\-Thread\-235\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^236\-Embroidery\-Thread\-75D2\-108D2\-120D2\-150D2\-236\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/75d2-108d2-120d2-150d2-embroidery-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^237\-Polyester\-Bonded\-Thread\-on\-Dyeing\-Tube\-237\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-on-dyeing-tube/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^238\-Polyester\-Bonded\-Thread\-150D3\-630D3\-840D4\-238\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-150d3-630d3-840d4/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^239\-Polyester\-High\-Tenacity\-Thread\-210D3\-420D3\-840D3\-239\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-high-tenacity-thread-210d3-420d3-840d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^240\-Nylon\-Bonded\-Thread\-210D3\-420D3\-630D3\-240\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-210d3-420d3-630d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^241\-Nylon\-Bonded\-Thread\-210D3\-420D3\-630D3\-241\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-210d3-420d3-630d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^242\-Nylon\-Bonded\-Thread\-210D3\-420D3\-630D3\-242\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-yarn-210d-3-420d-3-630d-3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^245\-Poly\-Poly\-Core\-Sewing\-Thread\-12s2\-16s2\-245\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-sewing-thread-12s2-16s2/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^246\-422\-Optical\-White\-Sewing\-Thread\-to\-Philippines\-246\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/422-optical-white-sewing-thread-to-philippines/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^247\-Optical\-White\-402422\-Sewing\-Thread\-247\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/optical-white-402422-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^248\-502\-Optical\-White\-Sewing\-Thread\-602\-Optical\-White\-Sewing\-Thread\-248\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/502-optical-white-sewing-thread-602-optical-white-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^249\-402\-603\-Black\-Sewing\-Thread\-249\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/402-603-black-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^250\-202\-203\-Black\-Sewing\-Thread\-250\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/202-203-black-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^251\-402\-422\-Black\-Sewing\-Thread\-402\-422\-251\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/402-422-black-sewing-thread-402-422/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^252\-High\-Tenacity\-120D3\-150D3\-210D3\-Polyester\-Thread\-252\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-tenacity-120d3-150d3-210d3-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^253\-150D3\-210D3\-420D3\-630D3\-Nylon\-Bonded\-Thread\-253\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/150d3-210d3-420d3-630d3-nylon-bonded-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^254\-Polyester\-Yarn\-603\-Optical\-White\-Polyester\-Spun\-Yarn\-254\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-yarn-603-optical-white-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^255\-202\-203\-Black\-Polyester\-Spun\-Yarn\-255\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/202-203-black-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^260\-Bleach\-White\-602\-603\-Polyester\-Spun\-Yarn\-260\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bleach-white-602-603-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^261\-Bleachl\-White\-42s2\-Polyester\-Spun\-Yarn\-to\-Indonesia\-261\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bleachl-white-42s2-polyester-spun-yarn-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^262\-Black\-Sewing\-Thread\-402\-to\-Vietnam\-262\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-sewing-thread-402-to-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^263\-Optical\-White\-402\-Polyester\-Yarn\-to\-Thailand\-263\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/optical-white-402-polyester-yarn-to-thailand/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^264\-Black\-Polyester\-Spun\-Yarn\-422\-to\-Indonesia\-264\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-422-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^270\-Poly\-Poly\-Core\-Sewing\-Thread\-402\-452\-270\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-sewing-thread-402-452/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^271\-High\-Tenacity\-Polyester\-Thread\-150D2\-210D2\-250D2\-300D2\-Sewing\-Thread\-271\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-150d2-210d2-250d2-300d2-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^272\-High\-Tenacity\-Polyester\-Thread\-210D3\-300D3\-for\-Quilting\-272\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-210d3-300d3-for-quilting/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^273\-Polyester\-Bonded\-Thread\-150D3\-210D3\-280D3\-273\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-150d3-210d3-280d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^274\-Black\-Sewing\-Thread\-402\-422\-Polyester\-Yarn\-274\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/black-sewing-thread-402-422-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^275\-Sirospun\-Sewing\-Thread\-402\-Black\-Yarn\-275\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/sirospun-sewing-thread-402-black-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^276\-Sirospun\-Yarn\-402\-Black\-Sewing\-Thread\-276\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/sirospun-sewing-thread-402-black-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^277\-No\-BPA\-Black\-Color\-402\-Sewing\-Thread\-277\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/no-bpa-black-color-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^278\-Polyester\-Bonded\-Thread\-210D3\-Exporting\-to\-Brazil\-278\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-210d3-exporting-to-brazil/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^279\-High\-Tenacity\-Polyester\-Thread\-210D3\-Exporting\-to\-Pakistan\-279\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-210d3-exporting-to-pakistan/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^280\-Nylon\-Bonded\-Thread\-150D3\-210D3\-250D3\-300D3\-420D3\-280\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-150d3-210d3-250d3-300d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^281\-Filament\-Polyester\-Bonded\-Thread\-150D3\-210D3\-420D3\-281\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/filament-polyester-bonded-thread-150d3-210d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^282\-75D2\-120D2\-150D2\-Polyester\-Embroidery\-Thread\-Yarn\-282\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/75d2-120d2-150d2-polyester-embroidery-thread-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^283\-Filament\-Polyester\-75D2\-120D2\-150D2\-for\-Embroidery\-Thread\-283\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/filament-polyester-75d2-120d2-150d2-for-embroidery-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^284\-Polyester\-Sewing\-Thread\-150D2\-210D2\-250D2\-300D2\-284\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-sewing-thread-150d2-210d2-250d2-300d2/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^285\-Bonded\-Sewing\-Thread\-150D3\-210D3\-300D3\-420D3\-285\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bonded-sewing-thread-150d3-210d3-300d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^287\-Polyester\-Bonded\-Thread\-210D3\-280D3\-420D3\-287\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-210d3-280d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^288\-210D3\-280D3\-420D3\-Polyester\-Bonded\-Thread\-288\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-210d3-280d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^289\-210D3\-420D3\-630D3\-Nylon\-Bonded\-Thread\-289\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-210d3-420d3-630d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^290\-250D3\-280D3\-300D3\-Nylon\-Bonded\-Thread\-290\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/250d3-280d3-300d3-nylon-bonded-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^291\-Heavy\-Duty\-Bag\-Closing\-Thread\-124\-125\-291\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-12-4-12-5-industrial-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^292\-Bag\-Closing\-Thread\-206\-208\-209\-292\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-206-208-209/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^295\-PTT\-FLEX\-High\-Elastic\-Sewing\-Thread\-\-200D\-300D\-450D\-Stretch\-Thread\-295\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/ptt-flex-high-elastic-sewing-thread-200d-300d-450d-stretch-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^296\-PTT\-FLEX\-High\-Elastic\-Sewing\-Thread\-\-200D\-300D\-450D\-Stretch\-Thread\-296\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/ptt-high-stretch-sewing-thread-200d-300d-450d-stretch-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^297\-PTT\-FLEX\-High\-Elastic\-Sewing\-Thread\-\-Stretch\-Seam\-Solution\-297\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/ptt-flex-high-elastic-sewing-thread-stretch-seam-solution/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^298\-PTT\-FLEX\-Stretch\-Sewing\-Thread\-\-Sustainable\-\-High\-Elongation\-298\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/ptt-flex-stretch-sewing-thread-sustainable-high-elongation/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^299\-150D2\-210D2\-High\-Tenacity\-Thread\-299\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/150d2-210d2-high-tenacity-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^300\-Chemical\-Bag\-Closing\-Thread\-124\-125\-300\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/chemical-bag-closing-thread-124-125/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^301\-206\-208\-20s9\-bag\-closing\-thread\-301\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/206-208-20s9-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^302\-Mattress\-Quilting\-Thread\-150D3\-210D3\-300D3\-302\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/mattress-quilting-thread-150d3-210d3-300d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^303\-Industrial\-Bag\-Closing\-Thread\-for\-PP\-Woven\-Bags\-303\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-for-pp-woven-bags/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^304\-Heavy\-Duty\-Bag\-Closing\-Thread\-206\-to\-Africa\-304\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/heavy-duty-bag-closing-thread-206-to-africa/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^305\-Industrial\-Bag\-Closing\-Thread\-206\-to\-Africa\-305\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-to-africa/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^306\-Mattress\-Sewing\-Thread\-150D3210D3300D3\-306\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/mattress-sewing-thread-150d3210d3300d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^307\-Heavy\-Duty\-Sewing\-Thread\-for\-Furniture\-Upholstery\-307\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/heavy-duty-sewing-thread-for-furniture-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^308\-Automotive\-Upholstery\-Sewing\-Thread\-308\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/automotive-upholstery-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^309\-Tent\-and\-Canvas\-Sewing\-Thread\-309\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/tent-and-canvas-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^310\-Mattress\-Manufacturing\-Sewing\-Thread\-to\-Mexico\-310\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/mattress-manufacturing-sewing-thread-to-mexico/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^311\-Mattress\-Manufacturing\-Quilting\-Thread\-to\-Poland\-311\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/mattress-manufacturing-quilting-thread-to-poland/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^312\-Polyester\-Sewing\-Thread\-for\-Mattress\-\-Bedding\-312\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-sewing-thread-for-mattress-bedding/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^313\-High\-Tenacity\-Polyester\-Thread\-280D3\-420D3\-313\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-280d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^314\-Filament\-Polyester\-Bonded\-Thread\-150D3\-210D3\-420D3\-314\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/filament-polyester-bonded-thread-150d3-210d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^315\-Nylon\-Bonded\-Thread\-210D3\-420D3\-630D3\-315\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-yarn-210d-3-420d-3-630d-3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^316\-Nylon\-66\-Bonded\-Thread\-316\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/nylon-66-bonded-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^317\-Heavy\-Duty\-Nylon\-Bonded\-Sewing\-Thread\-317\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/heavy-duty-nylon-bonded-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^318\-402\-Poly\-Poly\-Core\-Sewing\-Thread\-318\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/402-poly-poly-core-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^319\-452\-Poly\-Poly\-Core\-Sewing\-Thread\-319\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/452-poly-poly-core-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^320\-Heavy\-Duty\-Sewing\-Thread\-for\-Furniture\-Upholstery\-320\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/heavy-duty-sewing-thread-for-furniture-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^321\-Automotive\-Upholstery\-Sewing\-Thread\-321\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/automotive-upholstery-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^322\-Tent\-and\-Canvas\-Sewing\-Thread\-322\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/tent-and-canvas-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^323\-Bonded\-Nylon\-Sewing\-Thread\-for\-Leather\-Bags\-\-Upholstery\-323\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bonded-nylon-sewing-thread-for-leather-bags-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^324\-Polyester\-Bonded\-Thread\-for\-Outdoor\-Products\-324\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-for-outdoor-products/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^325\-Polyester\-Bonded\-Thread\-for\-Furniture\-Upholstery\-325\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-for-furniture-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^326\-Polyester\-Bonded\-Thread\-for\-Tent\-and\-Canvas\-326\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-for-tent-and-canvas/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^327\-206\-Bag\-Closing\-Thread\-327\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/206-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^328\-206\-Heavy\-Duty\-Bag\-Closing\-Thread\-328\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/206-heavy-duty-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^329\-Bonded\-Nylon\-Sewing\-Thread\-for\-Footware\-\-Shoes\-329\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bonded-nylon-sewing-thread-for-footware-shoes/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^330\-Bonded\-Nylon\-Sewing\-Thread\-for\-Leather\-Goods\-Bags\-\-Handbags\-330\.html$ [NC]
+RewriteRule ^e_productshow/?$ /products/bonded-nylon-sewing-thread-for-leather-goods-bags-handbags/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^9\-Quality\-control\-measures\-of\-colored\-yarn\-9\.html$ [NC]
+RewriteRule ^html_news/?$ /news/quality-control-measures-of-colored-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^10\-Mechanical\-properties\-of\-textile\-fibers\-10\.html$ [NC]
+RewriteRule ^html_news/?$ /news/mechanical-properties-of-textile-fibers/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^11\-The\-characteristics\-of\-Siro\-spinning\-11\.html$ [NC]
+RewriteRule ^html_news/?$ /news/the-characteristics-of-siro-spinning/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^12\-Spinning\-classification\-12\.html$ [NC]
+RewriteRule ^html_news/?$ /news/spinning-classification/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^13\-China\-Sewing\-Thread\-Manufacturer\-13\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-sewing-thread-manufacturer/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^14\-China\-Handwork\-Sewing\-Kits\-DIY\-Sewing\-14\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-handwork-sewing-kits-diy-sewing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^15\-China\-polyester\-spun\-yarn\-202402\-for\-sewing\-thread\-15\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-polyester-spun-yarn-202402-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^16\-203\-402\-Sewing\-Thread\-Export\-to\-South\-Africa\-16\.html$ [NC]
+RewriteRule ^html_news/?$ /news/203-402-sewing-thread-export-to-south-africa/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^17\-China\-Sewing\-Thread\-202\-203\-402\-502\-Export\-to\-Vietnam\-17\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-sewing-thread-202-203-402-502-export-to-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^18\-Supply\-High\-Tenacity\-100\-Polyester\-Filament\-Thread\-150D2150D3150D3210D3\-18\.html$ [NC]
+RewriteRule ^html_news/?$ /news/supply-high-tenacity-100-polyester-filament-thread-150d2150d3150d3210d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^19\-Polyester\-Spun\-Yarn\-Manufacturer\-Raw\-White\-to\-Dyeing\-19\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-spun-yarn-manufacturer-raw-white-to-dyeing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^20\-High\-Tenacity\-Polyester\-Thread\-150D3150D3210D3250D3\-Filament\-Thread\-20\.html$ [NC]
+RewriteRule ^html_news/?$ /news/high-tenacity-polyester-thread-150d3150d3210d3250d3-filament-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^21\-China\-Sewing\-Thread\-Export\-To\-Italy\-21\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-sewing-thread-export-to-italy/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^22\-Dope\-Dyed\-Polyester\-Spun\-Yarn\-for\-Sewing\-Thread\-22\.html$ [NC]
+RewriteRule ^html_news/?$ /news/dope-dyed-polyester-spun-yarn-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^23\-Polyester\-Spun\-Yarn\-402422\-Optical\-White\-Exporting\-to\-Egypt\-23\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-spun-yarn-402422-optical-white-exporting-to-egypt/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^24\-Polyester\-Spun\-Yarn\-502\-503\-Raw\-White\-Exporting\-to\-Bangladesh\-24\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-spun-yarn-502-503-raw-white-exporting-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^25\-China\-Bag\-Closing\-Thread\-104\-105\-106\-204\-206\-208\-209\-Polyester\-Spun\-Yarn\-25\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-bag-closing-thread-104-105-106-204-206-208-209-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^26\-Polyester\-Spun\-Yarn\-502\-503\-Exporting\-To\-Bangladesh\-26\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-spun-yarn-502-503-exporting-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^27\-Spun\-Polyester\-BlackOptical\-White\-202402\-Sewing\-Thread\-Exporting\-to\-Turkey\-27\.html$ [NC]
+RewriteRule ^html_news/?$ /news/spun-polyester-blackoptical-white-202402-sewing-thread-exporting-to-turkey/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^28\-Spun\-Polyester\-Sewing\-Thread\-402\-5000Yard\-Export\-to\-Morocco\-28\.html$ [NC]
+RewriteRule ^html_news/?$ /news/spun-polyester-sewing-thread-402-5000yard-export-to-morocco/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^29\-High\-Tenacity\-Polyester\-Thread\-210D\-210D\-exporting\-to\-Indonesia\-29\.html$ [NC]
+RewriteRule ^html_news/?$ /news/high-tenacity-polyester-thread-210d-210d-exporting-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^30\-Supply\-Black\-Polyester\-Spun\-Yarn\-40s2\-DDB\-for\-Sewing\-Thread\-30\.html$ [NC]
+RewriteRule ^html_news/?$ /news/supply-black-polyester-spun-yarn-40s2-ddb-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^31\-China\-Bag\-Closing\-Thread\-Exporting\-to\-Argentina\-31\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-bag-closing-thread-exporting-to-argentina/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^33\-Black\-Color\-Sewing\-thread\-402\-500g\-1000gcone\-exporting\-to\-Middle\-East\-33\.html$ [NC]
+RewriteRule ^html_news/?$ /news/black-color-sewing-thread-402-500g-1000gcone-exporting-to-middle-east/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^34\-Polyester\-Filament\-High\-Tenacity\-Thread\-250D2300D3\-exporting\-to\-Vietnam\-34\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-filament-high-tenacity-thread-250d2300d3-exporting-to-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^35\-Polyester\-Spun\-Yarn\-206\-for\-Bag\-Closing\-Thread\-to\-Malaysia\-35\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-spun-yarn-206-for-bag-closing-thread-to-malaysia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^36\-Optical\-White\-40s2\-Polyester\-Spun\-Yarn\-Exporting\-to\-Philippines\-36\.html$ [NC]
+RewriteRule ^html_news/?$ /news/optical-white-40s2-polyester-spun-yarn-exporting-to-philippines/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^37\-China\-40s2\-Sewing\-Thread\-Exporting\-to\-Russia\-37\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-40s2-sewing-thread-exporting-to-russia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^38\-DDB\-Black\-40s242s2\-Polyester\-Spun\-Yarn\-Exporting\-to\-EgyptTurkey\-38\.html$ [NC]
+RewriteRule ^html_news/?$ /news/ddb-black-40s242s2-polyester-spun-yarn-exporting-to-egyptturkey/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^39\-DDB\-Black\-40s2\-Polyester\-Spun\-Yarn\-Exporting\-to\-EgyptTurkey\-39\.html$ [NC]
+RewriteRule ^html_news/?$ /news/ddb-black-40s2-polyester-spun-yarn-exporting-to-egyptturkey/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^40\-Polyester\-Spun\-Yarn\-104\-106\-to\-Iran\-for\-Industrial\-Bag\-Closing\-Thread\-40\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-spun-yarn-104-106-to-iran-for-industrial-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^41\-China\-Sewing\-Thread\-402\-Good\-Price\-41\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-sewing-thread-402-good-price/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^42\-China\-Polyester\-402\-Sewing\-Thread\-40\-2\-Factory\-42\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-polyester-402-sewing-thread-40-2-factory/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^43\-China\-Polyester\-Spun\-Yarn\-202\-203\-402\-502\-503\-602\-603\-Factory\-43\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-polyester-spun-yarn-202-203-402-502-503-602-603-factory/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^44\-602\-603\-Polyester\-Spun\-Yarn\-Exporting\-To\-Vietnam\-44\.html$ [NC]
+RewriteRule ^html_news/?$ /news/602-603-polyester-spun-yarn-exporting-to-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^45\-We\-are\-at\-2023\-Yarn\-Expo\-45\.html$ [NC]
+RewriteRule ^html_news/?$ /news/we-are-at-2023-yarn-expo/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^46\-Recycled\-Polyester\-Spun\-Yarn\-Black\-and\-Optical\-White\-46\.html$ [NC]
+RewriteRule ^html_news/?$ /news/recycled-polyester-spun-yarn-black-and-optical-white/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^47\-China\-Polyester\-Spun\-Yarn\-Manufacturer\-47\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-polyester-spun-yarn-manufacturer/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^48\-Bag\-Closing\-Thread\-124Bag\-Closing\-Thread\-125\-48\.html$ [NC]
+RewriteRule ^html_news/?$ /news/bag-closing-thread-124bag-closing-thread-125/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^49\-Optical\-White\-21s\-Polyester\-Spun\-Yarn\-32s\-Recycled\-Polyester\-Spun\-Yarn\-49\.html$ [NC]
+RewriteRule ^html_news/?$ /news/optical-white-21s-polyester-spun-yarn-32s-recycled-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^50\-21s32s202402502602\-Polyester\-Spun\-Yarn\-In\-Warehouse\-50\.html$ [NC]
+RewriteRule ^html_news/?$ /news/21s32s202402502602-polyester-spun-yarn-in-warehouse/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^51\-Dope\-Dope\-Black\-and\-Optical\-White\-Polyester\-Spun\-Yarn\-51\.html$ [NC]
+RewriteRule ^html_news/?$ /news/dope-dope-black-and-optical-white-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^52\-Color\-Dyed\-Polyester\-Spun\-Yarn\-52\.html$ [NC]
+RewriteRule ^html_news/?$ /news/color-dyed-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^53\-We\-attend\-Istanbul\-Yarn\-Fair\-2023\-53\.html$ [NC]
+RewriteRule ^html_news/?$ /news/we-attend-istanbul-yarn-fair-2023/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^54\-China\-402\-Sewing\-thread\-Exporting\-to\-Peru\-54\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-402-sewing-thread-exporting-to-peru/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^55\-Exportacin\-de\-hilo\-de\-coser\-de\-China\-a\-Per\-Mxico\-Colombia\-Chile\-Argentina\-55\.html$ [NC]
+RewriteRule ^html_news/?$ /news/exportacin-de-hilo-de-coser-de-china-a-per-mxico-colombia-chile-argentina/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^56\-Optical\-White\-402\-422\-Polyester\-Spun\-Yarn\-to\-Turkey\-Egypt\-Philippine\-Myanmar\-Vietnam\-56\.html$ [NC]
+RewriteRule ^html_news/?$ /news/optical-white-402-422-polyester-spun-yarn-to-turkey-egypt-philippine-myanmar-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^57\-Intertextile\-Shanghai\-2023\-exhibition\-57\.html$ [NC]
+RewriteRule ^html_news/?$ /news/intertextile-shanghai-2023-exhibition/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^58\-100\-Polyester\-High\-Tenacity\-Sewing\-Thread\-58\.html$ [NC]
+RewriteRule ^html_news/?$ /news/100-polyester-high-tenacity-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^59\-DDB\-Black\-202302402422\-Polyester\-Spun\-Yarn\-59\.html$ [NC]
+RewriteRule ^html_news/?$ /news/ddb-black-202302402422-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^60\-Heavy\-duty\-bag\-closing\-thread\-12\-4\-12\-5\-for\-woven\-bags\-paper\-bags\-sacks\-compound\-bags\-60\.html$ [NC]
+RewriteRule ^html_news/?$ /news/heavy-duty-bag-closing-thread-12-4-12-5-for-woven-bags-paper-bags-sacks-compound-bags/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^61\-Hot\-Sell\-402\-Sewing\-Thread\-Big\-Cone\-Black\-Optical\-White\-61\.html$ [NC]
+RewriteRule ^html_news/?$ /news/hot-sell-402-sewing-thread-big-cone-black-optical-white/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^62\-DDB\-Black\-Polyester\-Spun\-Yarn\-202\-203\-302\-302\-402\-422\-502\-603\-for\-Sewing\-62\.html$ [NC]
+RewriteRule ^html_news/?$ /news/ddb-black-polyester-spun-yarn-202-203-302-302-402-422-502-603-for-sewing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^63\-Prime\-Quality\-502\-Polyester\-Spun\-Yarn\-to\-Bangladesh\-63\.html$ [NC]
+RewriteRule ^html_news/?$ /news/prime-quality-502-polyester-spun-yarn-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^64\-202\-203\-402\-502\-603\-Polyester\-Sewing\-Thread\-Factory\-64\.html$ [NC]
+RewriteRule ^html_news/?$ /news/202-203-402-502-603-polyester-sewing-thread-factory/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^65\-Big\-Cone\-402\-Sewing\-Thread\-40000\-Meters\-65\.html$ [NC]
+RewriteRule ^html_news/?$ /news/big-cone-402-sewing-thread-40000-meters/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^66\-Our\-Sewing\-Thread\-factory\-have\-OTEX\-100\-66\.html$ [NC]
+RewriteRule ^html_news/?$ /news/our-sewing-thread-factory-have-otex-100/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^67\-Prime\-Quality\-402\-502\-Optical\-White\-Polyester\-Yarn\-to\-Bangladesh\-67\.html$ [NC]
+RewriteRule ^html_news/?$ /news/prime-quality-402-502-optical-white-polyester-yarn-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^68\-China\-Nylon\-Bonded\-Thread\-Factory\-68\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-nylon-bonded-thread-factory/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^69\-Fishing\-PE\-Rope\-10\-40mm\-69\.html$ [NC]
+RewriteRule ^html_news/?$ /news/fishing-pe-rope-10-40mm/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^70\-Optical\-White\-Polyester\-Spun\-Yarn\-402422\-Exporting\-to\-Philippines\-70\.html$ [NC]
+RewriteRule ^html_news/?$ /news/optical-white-polyester-spun-yarn-402422-exporting-to-philippines/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^71\-Polyester\-Spun\-Yarn\-Optical\-White\-402\-422\-Bleach\-White\-exporting\-to\-Vietnam\-Thailand\-Malaysia\-Philippines\-Indonesia\-etc\-71\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-spun-yarn-optical-white-402-422-bleach-white-exporting-to-vietnam-thailand/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^72\-Black\-Polyester\-Sewing\-Thread\-402\-422\-Yarn\-to\-Indonesia\-72\.html$ [NC]
+RewriteRule ^html_news/?$ /news/black-polyester-sewing-thread-402-422-yarn-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^73\-1\-6mm\-PE\-Rope\-to\-Vietnam\-Thailand\-Philippines\-Malaysia\-Indonesia\-73\.html$ [NC]
+RewriteRule ^html_news/?$ /news/1-6mm-pe-rope-to-vietnam-thailand-philippines-malaysia-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^74\-Black\-Polyester\-Yarn\-to\-Producing\-Sewing\-Thread\-74\.html$ [NC]
+RewriteRule ^html_news/?$ /news/black-polyester-yarn-to-producing-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^75\-SGS\-fiber\-Spun\-Black\-Polyester\-Yarn\-for\-Sewing\-ThreadKnitting\-75\.html$ [NC]
+RewriteRule ^html_news/?$ /news/sgs-fiber-spun-black-polyester-yarn-for-sewing-threadknitting/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^76\-Optical\-White\-Bleach\-White\-Polyester\-Sewing\-Thread\-Yarn\-76\.html$ [NC]
+RewriteRule ^html_news/?$ /news/optical-white-bleach-white-polyester-sewing-thread-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^77\-OTEX100\-Sewing\-Thread\-Yarn\-77\.html$ [NC]
+RewriteRule ^html_news/?$ /news/otex100-sewing-thread-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^78\-SGS\-Polyester\-Sewing\-Thread\-Yarn\-78\.html$ [NC]
+RewriteRule ^html_news/?$ /news/sgs-polyester-sewing-thread-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^79\-Sirospun\-Polyester\-Spun\-Yarn\-for\-Sewing\-Thread\-79\.html$ [NC]
+RewriteRule ^html_news/?$ /news/sirospun-polyester-spun-yarn-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^80\-High\-Tenacity\-Polyester\-Thread\-210D3\-Exporting\-to\-Pakistan\-80\.html$ [NC]
+RewriteRule ^html_news/?$ /news/high-tenacity-polyester-thread-210d3-exporting-to-pakistan/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^81\-Polyester\-Bonded\-Thread\-210D3\-Exporting\-to\-Brazil\-81\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-bonded-thread-210d3-exporting-to-brazil/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^82\-Polyester\-Sewing\-Thread\-150D3\-210D3\-Exporting\-to\-Indonesia\-82\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polyester-sewing-thread-150d3-210d3-exporting-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^83\-China\-Factory\-High\-Tenacity\-Polyester\-Thread\-150D3\-210D3\-83\.html$ [NC]
+RewriteRule ^html_news/?$ /news/china-factory-high-tenacity-polyester-thread-150d3-210d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^84\-210D3\-High\-Tenacity\-Polyester\-Thread\-84\.html$ [NC]
+RewriteRule ^html_news/?$ /news/210d3-high-tenacity-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^85\-210D3\-High\-Tenacity\-Polyester\-Thread\-85\.html$ [NC]
+RewriteRule ^html_news/?$ /news/210d3-high-tenacity-polyester-thread-85/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^86\-Polysun\-Industrial\-Bag\-Closing\-Sewing\-Thread\-104\-206\-to\-Middle\-East\-Market\-86\.html$ [NC]
+RewriteRule ^html_news/?$ /news/polysun-industrial-bag-closing-sewing-thread-104-206-to-middle-east-market/? [R=301,L,NE]
+
+# 3. Canonicalize truncated / variant query strings such as ?252- or ?252
+#    Matches by legacy product ID and strips the query string
+RewriteCond %{QUERY_STRING} ^(?:92)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/100-spun-polyester-202-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:109)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/sewing-thread-kit-for-home-sewing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:110)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/sewing-thread-kit-for-hand-embroidery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:111)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/handwork-sewing-kits/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:116)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/optical-white-polyester-yarn-402-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:119)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-thread-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:132)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/100-spun-polyester-202-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:133)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/optical-white-402-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:136)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-502-polyester-yarn-502/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:137)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/optical-white-502-polyester-yarn-502-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:138)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/food-bag-closing-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:143)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-strength-100-polyester-filament-thread-150d2-polyester-filament-yarn-150d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:144)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/150d2210d2-polyester-filament-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:145)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-filament-thread-150d-210d-250d-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:154)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-104-208-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:156)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-402-ddb-402-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:161)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/602-603-polyester-spun-yarn-602-603-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:162)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-402-422-polyester-spun-yarn-black-402-422-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:164)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-202-203-black-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:165)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-502-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:166)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/prime-quality-polyester-yarn-402-603-to-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:167)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-503-pakistan/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:168)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-cheap-price-402-sewing-thread-2000meter-20000meter/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:169)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-sewing-thread-402-5000y5000m/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:171)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-strength-150d2-150d3-filament-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:173)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/150d3-420d2-polyester-filament-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:175)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-12s4-12s5-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:176)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-spun-yarn-18s4-18s6-for-bag-closing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:178)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/industrial-bag-stitching-thread-20s6-20s8/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:179)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-12s4-12s5/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:180)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/sack-bag-closing-thread-18s3-18s5/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:182)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-206-208-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:183)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/40s2-polyester-yarn-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:184)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/40s2-polyester-spun-yarn-for-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:185)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-polyester-spun-yarn-20s2-20s3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:186)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-60s3-polyester-spun-yarn-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:187)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/40s2-polyester-spun-yarn-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:188)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/40s2-sewing-thread-to-italy/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:190)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-bag-closing-thread-10s4-20s6-20s8-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:191)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-208/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:192)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/spun-polyester-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:193)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/optical-white-502-polyester-yarn-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:194)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-502-sewing-thread-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:195)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/202203402-sewing-thread-500-1000g/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:196)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-polyester-603-sewing-thread-cheap-price/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:198)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/good-price-polyester-spun-yarn-602-603/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:199)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/blue-light-optical-white-402-502-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:200)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-402-polyester-spun-yarn-402-thailand/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:201)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/402-polyester-spun-yarn-422-to-turkey/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:202)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-12-4-12-5-industrial-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:203)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-103-bag-closing-thread-124-bag-closing-thread-206/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:204)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-208/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:205)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/ddb-402-422-black-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:206)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/semi-dull-polyester-spun-yarn-402-422-to-peru/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:207)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-209-to-thailand/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:208)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/prime-quality-polyester-spun-yarn-45-2-to-bangladesh/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:209)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-402-ddb-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:210)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-105-206-209-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:211)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/dope-dyed-black-high-tenacity-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:217)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:218)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-high-tenacity-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:219)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-spun-yarn-402-for-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:220)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:221)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-spun-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:222)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/402-sewing-thread-5000m-to-russia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:224)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/china-402-sewing-thread-to-peru/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:225)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/402-sewing-thread-30000meters/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:228)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/75d2-108d2-120d2-150d2-embroidery-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:229)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/pbt-flex-thread-tex27/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:230)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/pbt-flex-thread-tkt110-tkt120/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:231)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/ptt-flex-thread-200d-300d-450d/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:232)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-flat-braided-thread-on-dyeing-tube/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:233)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-moccasins-thread-for-dyeing/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:235)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:236)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/75d2-108d2-120d2-150d2-embroidery-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:237)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-on-dyeing-tube/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:238)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-150d3-630d3-840d4/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:239)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-high-tenacity-thread-210d3-420d3-840d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:240)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-210d3-420d3-630d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:241)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-210d3-420d3-630d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:242)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-yarn-210d-3-420d-3-630d-3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:245)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-sewing-thread-12s2-16s2/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:246)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/422-optical-white-sewing-thread-to-philippines/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:247)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/optical-white-402422-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:248)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/502-optical-white-sewing-thread-602-optical-white-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:249)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/402-603-black-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:250)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/202-203-black-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:251)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/402-422-black-sewing-thread-402-422/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:252)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-tenacity-120d3-150d3-210d3-polyester-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:253)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/150d3-210d3-420d3-630d3-nylon-bonded-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:254)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-yarn-603-optical-white-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:255)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/202-203-black-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:260)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bleach-white-602-603-polyester-spun-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:261)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bleachl-white-42s2-polyester-spun-yarn-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:262)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-sewing-thread-402-to-vietnam/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:263)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/optical-white-402-polyester-yarn-to-thailand/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:264)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-polyester-spun-yarn-422-to-indonesia/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:270)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/poly-poly-core-sewing-thread-402-452/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:271)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-150d2-210d2-250d2-300d2-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:272)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-210d3-300d3-for-quilting/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:273)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-150d3-210d3-280d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:274)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/black-sewing-thread-402-422-polyester-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:275)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/sirospun-sewing-thread-402-black-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:276)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/sirospun-sewing-thread-402-black-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:277)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/no-bpa-black-color-402-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:278)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-210d3-exporting-to-brazil/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:279)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-210d3-exporting-to-pakistan/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:280)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-150d3-210d3-250d3-300d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:281)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/filament-polyester-bonded-thread-150d3-210d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:282)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/75d2-120d2-150d2-polyester-embroidery-thread-yarn/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:283)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/filament-polyester-75d2-120d2-150d2-for-embroidery-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:284)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-sewing-thread-150d2-210d2-250d2-300d2/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:285)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bonded-sewing-thread-150d3-210d3-300d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:287)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-210d3-280d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:288)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-210d3-280d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:289)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-210d3-420d3-630d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:290)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/250d3-280d3-300d3-nylon-bonded-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:291)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-12-4-12-5-industrial-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:292)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bag-closing-thread-206-208-209/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:295)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/ptt-flex-high-elastic-sewing-thread-200d-300d-450d-stretch-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:296)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/ptt-high-stretch-sewing-thread-200d-300d-450d-stretch-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:297)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/ptt-flex-high-elastic-sewing-thread-stretch-seam-solution/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:298)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/ptt-flex-stretch-sewing-thread-sustainable-high-elongation/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:299)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/150d2-210d2-high-tenacity-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:300)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/chemical-bag-closing-thread-124-125/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:301)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/206-208-20s9-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:302)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/mattress-quilting-thread-150d3-210d3-300d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:303)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-for-pp-woven-bags/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:304)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/heavy-duty-bag-closing-thread-206-to-africa/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:305)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/industrial-bag-closing-thread-206-to-africa/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:306)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/mattress-sewing-thread-150d3210d3300d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:307)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/heavy-duty-sewing-thread-for-furniture-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:308)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/automotive-upholstery-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:309)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/tent-and-canvas-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:310)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/mattress-manufacturing-sewing-thread-to-mexico/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:311)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/mattress-manufacturing-quilting-thread-to-poland/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:312)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-sewing-thread-for-mattress-bedding/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:313)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/high-tenacity-polyester-thread-280d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:314)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/filament-polyester-bonded-thread-150d3-210d3-420d3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:315)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/nylon-bonded-thread-yarn-210d-3-420d-3-630d-3/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:316)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/nylon-66-bonded-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:317)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/heavy-duty-nylon-bonded-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:318)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/402-poly-poly-core-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:319)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/452-poly-poly-core-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:320)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/heavy-duty-sewing-thread-for-furniture-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:321)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/automotive-upholstery-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:322)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/tent-and-canvas-sewing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:323)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bonded-nylon-sewing-thread-for-leather-bags-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:324)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-for-outdoor-products/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:325)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-for-furniture-upholstery/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:326)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/polyester-bonded-thread-for-tent-and-canvas/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:327)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/206-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:328)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/206-heavy-duty-bag-closing-thread/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:329)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bonded-nylon-sewing-thread-for-footware-shoes/? [R=301,L,NE]
+RewriteCond %{QUERY_STRING} ^(?:330)(?:-|$|\.)
+RewriteRule ^e_productshow/?$ /products/bonded-nylon-sewing-thread-for-leather-goods-bags-handbags/? [R=301,L,NE]
+
+# 4. Exact 301 redirects — legacy category & static paths
+RewriteRule ^$ /news/ [R=301,L,NE]
+RewriteRule ^e_aboutus$ /about/ [R=301,L,NE]
+RewriteRule ^e_products$ /products/ [R=301,L,NE]
+RewriteRule ^e_news$ /news/ [R=301,L,NE]
+RewriteRule ^e_contact$ /contact/ [R=301,L,NE]
+RewriteRule ^e_products/Polyester\-Yarn\-14\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Filament\-Polyester\-Thread\-14\-19\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Spun\-Polyester\-Thread\-14\-18\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Sewing\-Thread\-11\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/High\-Elastic\-Sewing\-Thread\-11\-20\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Filament\-Polyester\-Sewing\-Thread\-11\-16\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Spun\-Polyester\-Sewing\-Thread\-11\-15\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/High\-Tenacity\-Sewing\-Thread\-19\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Nylon\-Thread\-\-Bonded\-Thread\-19\-22\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Polyester\-Thread\-\-Bonded\-Thread\-19\-21\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_products/Industrial\-Bag\-Closing\-Thread\-17\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_news/1\-1\.html$ /news/ [R=301,L,NE]
+RewriteRule ^e_news/6\-1\.html$ /news/ [R=301,L,NE]
+
+# 5. Fallback for legacy directories and index_fl.asp query variants
+RewriteRule ^e_products/index_fl\.asp$ /products/ [R=301,L,NE]
+RewriteRule ^e_products/?$ /products/ [R=301,L,NE]
+RewriteRule ^e_productshow/?$ /products/ [R=301,L,NE]
+RewriteRule ^html_news/?$ /news/ [R=301,L,NE]
+RewriteRule ^e_news/?$ /news/ [R=301,L,NE]
+RewriteRule ^e_aboutus/?$ /about/ [R=301,L,NE]
+RewriteRule ^e_contact/?$ /contact/ [R=301,L,NE]
+
+# 6. Canonicalize trailing slash and remove index.html
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L,NE]
+RewriteRule ^index\.html$ / [R=301,L,NE]
+
+# 7. Performance & security headers
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json application/xml image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|webp|svg|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+<Files ".htaccess">
+  Require all denied
+</Files>
+ErrorDocument 404 /404.html
